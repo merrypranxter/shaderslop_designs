@@ -1,0 +1,361 @@
+[
+  {
+    "stem": "amazing_20260618_112005",
+    "tags": [
+      "rule 30"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/amazing_20260618_112005.js"
+    ]
+  },
+  {
+    "stem": "chimeric_prism_cathedral_20260624_191358",
+    "tags": [
+      "rule 30"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/chimeric_prism_cathedral_20260624_191358.js"
+    ]
+  },
+  {
+    "stem": "chroma-soup_20260701_224031",
+    "tags": [
+      "automata",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/chroma-soup_20260701_224031.js"
+    ]
+  },
+  {
+    "stem": "computational_soup_20260702_232915",
+    "tags": [
+      "rule 30"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/computational_soup_20260702_232915.js"
+    ]
+  },
+  {
+    "stem": "computational_soup_20260704_193008",
+    "tags": [
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/computational_soup_20260704_193008.js"
+    ]
+  },
+  {
+    "stem": "computational_soup_20260704_193544",
+    "tags": [
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/computational_soup_20260704_193544.js"
+    ]
+  },
+  {
+    "stem": "computational_soup_20260704_200521",
+    "tags": [
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/computational_soup_20260704_200521.js"
+    ]
+  },
+  {
+    "stem": "computational_soup_20260704_203039",
+    "tags": [
+      "automata",
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/computational_soup_20260704_203039.js"
+    ]
+  },
+  {
+    "stem": "computational-soup_20260702_235404",
+    "tags": [
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/computational-soup_20260702_235404.js"
+    ]
+  },
+  {
+    "stem": "computational-soup_20260704_193435",
+    "tags": [
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/computational-soup_20260704_193435.js"
+    ]
+  },
+  {
+    "stem": "dmt_breakthrough_20260816_204527",
+    "tags": [
+      "lenia"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/dmt_breakthrough_20260816_204527.js"
+    ]
+  },
+  {
+    "stem": "dmt-breakthrough_20260816_205704",
+    "tags": [
+      "lenia"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/dmt-breakthrough_20260816_205704.js"
+    ]
+  },
+  {
+    "stem": "dreamtime_20260615_222840",
+    "tags": [
+      "rule 30"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/dreamtime_20260615_222840.js"
+    ]
+  },
+  {
+    "stem": "dreamtime_20260615_224222",
+    "tags": [
+      "rule 30"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/dreamtime_20260615_224222.js"
+    ]
+  },
+  {
+    "stem": "dreamtime-fungi_20260617_134722",
+    "tags": [
+      "rule 30"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/dreamtime-fungi_20260617_134722.js"
+    ]
+  },
+  {
+    "stem": "dreamtime-repos_20260615_223840",
+    "tags": [
+      "rule 30"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/dreamtime-repos_20260615_223840.js"
+    ]
+  },
+  {
+    "stem": "lenia-reef",
+    "tags": [
+      "lenia"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/repo_script_js5_code/blob/3088a428c569017fbfff019203103671b8eb3f8a/lenia-reef.js",
+      "https://github.com/merrypranxter/repo_script_js5_code/blob/3088a428c569017fbfff019203103671b8eb3f8a/lenia-reef.html"
+    ]
+  },
+  {
+    "stem": "morphogenetic-attractor_20260809_090552",
+    "tags": [
+      "lenia"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/morphogenetic-attractor_20260809_090552.js"
+    ]
+  },
+  {
+    "stem": "neon_trash_oracle_20260709_115441",
+    "tags": [
+      "lenia"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/neon_trash_oracle_20260709_115441.js"
+    ]
+  },
+  {
+    "stem": "neon_trash_oracle_20260709_133238",
+    "tags": [
+      "automaton",
+      "lenia"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/neon_trash_oracle_20260709_133238.js"
+    ]
+  },
+  {
+    "stem": "neon_trash_oracle_20260709_212210",
+    "tags": [
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/neon_trash_oracle_20260709_212210.js"
+    ]
+  },
+  {
+    "stem": "neon_trash_oracle_20260715_154017",
+    "tags": [
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/neon_trash_oracle_20260715_154017.js"
+    ]
+  },
+  {
+    "stem": "neon_trash_oracle_20260725_232816",
+    "tags": [
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/neon_trash_oracle_20260725_232816.js"
+    ]
+  },
+  {
+    "stem": "neon_trash_oracle_20260725_233644",
+    "tags": [
+      "automata",
+      "lenia"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/neon_trash_oracle_20260725_233644.js"
+    ]
+  },
+  {
+    "stem": "neon_trash_oracle_20260725_234300",
+    "tags": [
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/neon_trash_oracle_20260725_234300.js"
+    ]
+  },
+  {
+    "stem": "neon-trash-oracle_20260709_134234",
+    "tags": [
+      "automata",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/neon-trash-oracle_20260709_134234.js"
+    ]
+  },
+  {
+    "stem": "radshit_20260619_113759",
+    "tags": [
+      "rule 30",
+      "rule 90"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/radshit_20260619_113759.js"
+    ]
+  },
+  {
+    "stem": "radshit_20260619_115422",
+    "tags": [
+      "automata",
+      "lenia",
+      "rule 30",
+      "rule 90"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/radshit_20260619_115422.js"
+    ]
+  },
+  {
+    "stem": "radshit_20260619_120441",
+    "tags": [
+      "automata",
+      "lenia",
+      "rule 30",
+      "rule 90"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/radshit_20260619_120441.js"
+    ]
+  },
+  {
+    "stem": "radshit_20260619_121547",
+    "tags": [
+      "automata",
+      "lenia",
+      "rule 30"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/radshit_20260619_121547.js"
+    ]
+  },
+  {
+    "stem": "repo-chroma-soup_20260701_222310",
+    "tags": [
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/repo-chroma-soup_20260701_222310.js"
+    ]
+  },
+  {
+    "stem": "repo-chroma-soup_20260701_224626",
+    "tags": [
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/repo-chroma-soup_20260701_224626.js"
+    ]
+  },
+  {
+    "stem": "repo-chroma-soup_20260701_224848",
+    "tags": [
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/repo-chroma-soup_20260701_224848.js"
+    ]
+  },
+  {
+    "stem": "repo-chroma-soup_20260702_234607",
+    "tags": [
+      "automata",
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/repo-chroma-soup_20260702_234607.js"
+    ]
+  },
+  {
+    "stem": "repo-chroma-soup_20260704_065310",
+    "tags": [
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/repo-chroma-soup_20260704_065310.js"
+    ]
+  },
+  {
+    "stem": "repo-chroma-soup_20260704_071701",
+    "tags": [
+      "lenia",
+      "sandpile"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shaderfiles3/blob/564da922838fcd8fd80a5b39c8dd98fe10bca271/repo-chroma-soup_20260704_071701.js"
+    ]
+  },
+  {
+    "stem": "retro-morphogenesis_20260618_094806",
+    "tags": [
+      "lenia"
+    ],
+    "sources": [
+      "https://github.com/merrypranxter/shader_files_2/blob/cb0747dccfe2ea8de60cee0b2ca75a8a728d20b2/retro-morphogenesis_20260618_094806.js"
+    ]
+  }
+]
